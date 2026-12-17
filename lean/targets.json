@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000640-A76A-SumsetsWithBoundedRepresentationsHaveNearFullLowerDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b5d6ece569f6d494d4304f9dbba1e2798904495dafee48ae0b99f02fa776ffd0",
+      "source": {
+        "revision": "d4e43780934c230bb504cb6ab80c857f6ce926ad",
+        "path": "README.md",
+        "sha256": "345b3ab1c79066b5cc77fb87aaa5a4882c0f9aaaf40551e178f0bf402de22a7e",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 1.3, printed p. 263 (PDF page 3), the question beginning “Is it true that for every” and its following displayed inequality. The representation count is defined at the start of Section 1.3 on printed p. 262 (PDF page 2).",
+        "prior_credit": "Paul Erdős posed the question in Section 1.3. Thomas F. Bloom’s Erdős Problems records the lower-density formulation as Problem 749. The Formal Conjectures Authors formalized that formulation as a Lean statement."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $\\varepsilon>0$, do there exist a set $A\\subseteq\\mathbb{N}$ and a constant $C\\in\\mathbb{N}$ such that $\\underline d(A+A)\\geq 1-\\varepsilon$ and $r_A(n)\\leq C$ for every $n\\in\\mathbb{N}$? The bound $C$ may depend on $\\varepsilon$.",
+          "title": "Can a sumset with bounded representation counts have lower density arbitrarily close to one? (Erdős Problem 749)",
+          "value": "A formal statement fixes the tradeoff between coverage of the natural numbers by the sumset and a single representation bound that applies to every sum."
+        },
+        "zh": {
+          "statement": "对每个实数 $\\varepsilon>0$，是否存在集合 $A\\subseteq\\mathbb{N}$ 和常数 $C\\in\\mathbb{N}$，使得 $\\underline d(A+A)\\geq 1-\\varepsilon$，且对每个 $n\\in\\mathbb{N}$ 都有 $r_A(n)\\leq C$？常数 $C$ 可以依赖于 $\\varepsilon$。",
+          "title": "表示数有界的和集，其下密度能否任意接近一？（Erdős 第 749 题）",
+          "value": "形式化题面明确了和集覆盖自然数的比例要求，以及对所有和都适用的统一表示数上界。"
+        }
+      }
+    }
+  }
 }
